@@ -4,7 +4,10 @@ cv:
   location: Minneapolis
   email: ben@bensoyka.com
   phone: +1-253-344-0299
-  website: https://bensoyka.com
+  custom_connections:
+    - fontawesome_icon: link
+      placeholder: bensoyka.com
+      url: https://bensoyka.com/?utm_source=cv&utm_medium=referral
   social_networks:
     - network: LinkedIn
       username: bsoyka
