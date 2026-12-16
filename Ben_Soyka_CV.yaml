@@ -67,14 +67,6 @@ cv:
           - Learned techniques to process large inputs with efficiency and accuracy.
           - Maintain a collection of public solutions with proper documentation and a focus on clean, easy-to-understand code.
     "Activities and Leadership":
-      - company: "[Twin Cities Rotaract Club at UMN](https://gopherlink.umn.edu/4567/home/)"
-        position: President
-        start_date: 2024-09
-        location: Minneapolis, MN
-        highlights:
-          - Lead an active student organization dedicated to volunteering with various community initiatives in the Minneapolis area.
-          - Manage an executive board and officer team to lead the club's activities and decisions.
-          - Previously served as Vice President and Communications Coordinator.
       - company: "[UMN Rocket Team](https://rkt.aem.umn.edu/)"
         position: IREC Project Lead
         start_date: 2025-09
@@ -99,6 +91,15 @@ cv:
         highlights:
           - Serve as a founding officer of a student organization dedicated to casual rock climbing.
           - Handle legal/financial matters as the club develops, including managing budgets, grant proposals, and compliance with IRS regulations and university policies.
+      - company: "[Twin Cities Rotaract Club at UMN](https://gopherlink.umn.edu/4567/home/)"
+        position: President
+        start_date: 2024-09
+        end_date: 2026-12-11
+        location: Minneapolis, MN
+        highlights:
+          - Led an active student organization dedicated to volunteering with various community initiatives in the Minneapolis area.
+          - Managed an executive board and officer team to lead the club's activities and decisions.
+          - Previously served as Vice President and Communications Coordinator.
       - company: "[UMN Science and Engineering Student Board](https://sesb.umn.edu/)"
         position: Mental Health Subdirector
         start_date: 2024-09
