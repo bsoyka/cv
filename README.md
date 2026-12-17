@@ -16,8 +16,9 @@ through GitHub Actions:
 1. [RenderCV](https://docs.rendercv.com/) compiles
    [the source YAML file](Ben_Soyka_CV.yaml) to a PDF.
 2. The new PDF is pushed to
-   [my website repository](https://gh.bsoyka.,e/website).
-3. Cloudflare rebuilds my website and deploys the new CV document worldwide.
+   [my brand repository](https://gh.bsoyka.me/bsoyka).
+3. That repository syncs its assets to Amazon S3, and CloudFront serves the new
+   CV document worldwide.
 
 All of this happens within about a minute, enabling me to quickly publish
 changes to this document with minimal effort.
@@ -48,7 +49,7 @@ flowchart LR
     end
   end
 
-  subgraph website["bsoyka/website"]
+  subgraph brand["bsoyka/bsoyka"]
     PDF@{ shape: doc, label: "Published copy of PDF" }
   end
 
