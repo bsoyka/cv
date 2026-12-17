@@ -126,8 +126,19 @@ cv:
         summary: Awarded for supporting morale activities for thousands of military family members.
 design:
   theme: classic
+  colors:
+    name: "#2f62b5"
+    headline: "#2f62b5"
+    connections: "#2f62b5"
+    section_titles: "#2f62b5"
+    links: "#2f62b5"
   typography:
-    font_family: IBM Plex Sans
+    font_family:
+      body: IBM Plex Sans
+      name: Bricolage Grotesque
+      headline: IBM Plex Sans
+      connections: IBM Plex Sans
+      section_titles: Bricolage Grotesque
 settings:
   render_command:
     dont_generate_markdown: true
