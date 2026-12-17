@@ -14,7 +14,8 @@ resume, but rather a broader list of the things I've spent my time on.
 Every time I push changes to this repo, the following occurs automatically
 through GitHub Actions:
 1. [RenderCV](https://docs.rendercv.com/) compiles
-   [the source YAML file](Ben_Soyka_CV.yaml) to a PDF.
+   [the source YAML file](Ben_Soyka_CV.yaml) to a PDF, in the main color from
+   [my brand](https://assets.bensoyka.com/brand.json).
 2. The new PDF is pushed to
    [my brand repository](https://gh.bsoyka.me/bsoyka).
 3. That repository syncs its assets to Amazon S3, and CloudFront serves the new
@@ -22,6 +23,8 @@ through GitHub Actions:
 
 All of this happens within about a minute, enabling me to quickly publish
 changes to this document with minimal effort.
+
+When my brand's colors change, my brand repository rebuilds the CV by itself.
 
 ## Tooling reference
 

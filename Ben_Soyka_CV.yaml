@@ -126,12 +126,7 @@ cv:
         summary: Awarded for supporting morale activities for thousands of military family members.
 design:
   theme: classic
-  colors:
-    name: "#2f62b5"
-    headline: "#2f62b5"
-    connections: "#2f62b5"
-    section_titles: "#2f62b5"
-    links: "#2f62b5"
+  colors: {} # scripts/build.sh fills these in from my brand
   typography:
     font_family:
       body: IBM Plex Sans

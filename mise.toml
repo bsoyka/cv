@@ -6,4 +6,4 @@ _.python.venv = { path = ".venv", create = false }
 
 [tasks.build]
 description = "Render the CV"
-run = "uv run rendercv render Ben_Soyka_CV.yaml"
+run = "scripts/build.sh"
