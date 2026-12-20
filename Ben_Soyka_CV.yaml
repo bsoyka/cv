@@ -130,10 +130,10 @@ design:
   typography:
     font_family:
       body: IBM Plex Sans
-      name: Bricolage Grotesque
+      name: Funnel Display
       headline: IBM Plex Sans
       connections: IBM Plex Sans
-      section_titles: Bricolage Grotesque
+      section_titles: Funnel Display
 settings:
   render_command:
     dont_generate_markdown: true
